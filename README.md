@@ -19,7 +19,7 @@ Full Stack Developer interested in building real-world applications and solving 
 - **Echelon 2K26 – Mobile Debugger:** Android debugging and mobile device analysis using ADB (Android Debug Bridge).
 
 ### 📚 Currently Learning
-DSA in C++ | DBMS | OS | Computer Networks | Full Stack Development
+DSA in C++
 
 ### 📊 GitHub Stats
 
