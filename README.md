@@ -15,8 +15,8 @@ Full Stack Developer interested in building real-world applications and solving 
 ### 🚀 Projects
 - **EduSaarthi:** Scholarship and education portal.
 - **AuraAvenue:** Travel web application.
-- **Echelon 2K26:** Hackathon project.
-- **Mobile Debugger:** Android debugging and mobile device analysis using ADB.
+- **Red-Alert (ESA Mission 1):** Real-time telemetry monitoring and visualization system using Python and FastAPI.
+- **Echelon 2K26 – Mobile Debugger:** Android debugging and mobile device analysis using ADB (Android Debug Bridge).
 
 ### 📚 Currently Learning
 DSA in C++ | DBMS | OS | Computer Networks | Full Stack Development
