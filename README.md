@@ -12,7 +12,6 @@ Full Stack Developer interested in building real-world applications and solving 
 - **Tools:** Git, GitHub, VS Code
 
 ### 🚀 Projects
-- **SVNIT Buy & Sell:** Student marketplace for SVNIT.
 - **EduSaarthi:** Scholarship and education portal.
 - **AuraAvenue:** Travel web application.
 - **Echelon 2K26:** Hackathon project.
