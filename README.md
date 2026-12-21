@@ -9,12 +9,14 @@ Full Stack Developer interested in building real-world applications and solving 
 - **Frontend:** React.js, HTML, CSS, Tailwind CSS
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB, Supabase, Oracle
-- **Tools:** Git, GitHub Desktop, VS Code
+- **Tools:** Git, GitHub Desktop, VS Code, ADB (Android Debug Bridge)
+- **Other:** Android Debugging, Mobile Forensics
 
 ### 🚀 Projects
 - **EduSaarthi:** Scholarship and education portal.
 - **AuraAvenue:** Travel web application.
 - **Echelon 2K26:** Hackathon project.
+- **Mobile Debugger:** Android debugging and mobile device analysis using ADB.
 
 ### 📚 Currently Learning
 DSA in C++ | DBMS | OS | Computer Networks | Full Stack Development
