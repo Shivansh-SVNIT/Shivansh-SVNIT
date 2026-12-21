@@ -9,7 +9,7 @@ Full Stack Developer interested in building real-world applications and solving 
 - **Frontend:** React.js, HTML, CSS, Tailwind CSS
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB, Supabase, Oracle
-- **Tools:** Git, GitHub, VS Code
+- **Tools:** Git, GitHub Desktop, VS Code
 
 ### 🚀 Projects
 - **EduSaarthi:** Scholarship and education portal.
