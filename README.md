@@ -27,7 +27,6 @@ DSA in C++ | DBMS | OS | Computer Networks | Full Stack Development
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivansh-SVNIT&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
 </p>
 
-### 🤝 Connect
-- GitHub: [Shivansh-SVNIT](https://github.com/Shivansh-SVNIT)
-- LinkedIn: Add your profile link
-
+### 🤝 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/shivansh-sharma-21b2a8383/)
+- [LeetCode](https://leetcode.com/u/Shivansh-SVNIT/)
